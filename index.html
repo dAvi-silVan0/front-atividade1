@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Consumo de API - JSON</title>
+        <link rel="stylesheet" href="style.css">
+
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <!-- windows eh fogo, pelo menos tem o bruno de extensão -->
+    </head>
+
+    <body>
+        <main class="container">
+            <section class="form-section">
+                <h2>Criar Novo Post </h2>
+                <form id="post-form">
+                    <div class="form-group">
+                        <label for="title">Título</label>
+                        <input type="text" id="title" placeholder="Digite o título do post" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="body">Corpo do Post</label>
+                        <textarea id="body" rows="3" placeholder="Digite o conteúdo" required></textarea>
+                    </div>
+                    <button type="submit" id="submit-btn">Enviar Post</button>
+                </form>
+            </section>
+
+            
+            <div id="loading" class="hidden"> Carregando...</div>
+            <div id="error-message" class="hidden error"></div>
+            <div id="success-message" class="hidden success"></div>
+
+            
+            <section class="posts-section">
+                <h2>Últimos Posts</h2>
+                <ul id="posts-list"></ul>
+            </section>
+        </main>
+        
+        
+        <script src="script.js"></script>
+    </body>
+</html>
+
